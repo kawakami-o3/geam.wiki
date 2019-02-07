@@ -1,3 +1,17 @@
+[[erlang-questions] Is there a good source for documentation on BEAM?](http://erlang.org/pipermail/erlang-questions/2012-May/066515.html)
+==================================================================================================================
+
+
+
+[File format for Beam R5 and later](http://www.erlang.se/~bjorn/beam_file_format.html)
+==================================================================================================================
+
+
+
+[happi/theBeamBook](https://github.com/happi/theBeamBook)
+==================================================================================================================
+
+
 
 [The Erlang BEAM Virtual Machine Specification](http://www.cs-lab.org/historical_beam_instruction_set.html)
 ==================================================================================================================
