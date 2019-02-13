@@ -1,18 +1,17 @@
-[OTPメモ](OTPメモ)
+* [OTPメモ](OTPメモ)
 
 
-[BEAM File Format](http://beam-wisdoms.clau.se/en/latest/indepth-beam-file.html)
-==================================================================================================================
-
-[[erlang-questions] Is there a good source for documentation on BEAM?](http://erlang.org/pipermail/erlang-questions/2012-May/066515.html)
-==================================================================================================================
+* BEAM File Format
+  * http://beam-wisdoms.clau.se/en/latest/indepth-beam-file.html
 
 
+* [erlang-questions] Is there a good source for documentation on BEAM?
+  * http://erlang.org/pipermail/erlang-questions/2012-May/066515.html
 
-[File format for Beam R5 and later](http://www.erlang.se/~bjorn/beam_file_format.html)
-==================================================================================================================
+* File format for Beam R5 and later
+  * http://www.erlang.se/~bjorn/beam_file_format.html
 
-一部情報が古く、正確ではなくなっている。
+  * 一部情報が古く、正確ではなくなっている。
 
 [happi/theBeamBook](https://github.com/happi/theBeamBook)
 ==================================================================================================================
