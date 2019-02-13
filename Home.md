@@ -14,9 +14,8 @@
 
   * 一部情報が古く、正確ではなくなっている。
 
-[happi/theBeamBook](https://github.com/happi/theBeamBook)
-==================================================================================================================
-
+* happi/theBeamBook
+  * https://github.com/happi/theBeamBook
 
 
 [The Erlang BEAM Virtual Machine Specification](http://www.cs-lab.org/historical_beam_instruction_set.html)
