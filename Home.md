@@ -1,5 +1,6 @@
 * [OTPメモ](OTPメモ)
 
+* https://www.reddit.com/r/erlang/comments/52gebj/technical_documentation_for_the_vm_beam
 
 * BEAM File Format
   * http://beam-wisdoms.clau.se/en/latest/indepth-beam-file.html
