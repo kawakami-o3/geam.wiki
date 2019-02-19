@@ -1,6 +1,8 @@
 * [OTPメモ](OTPメモ)
 
 * [happi/theBeamBook](https://github.com/happi/theBeamBook)
+  * [Modules and The BEAM File Format (16p)](https://happi.github.io/theBeamBook/#CH-beam_modules)
+
 
 * https://www.reddit.com/r/erlang/comments/52gebj/technical_documentation_for_the_vm_beam
 
