@@ -1,5 +1,7 @@
 * [OTPメモ](OTPメモ)
 
+* [happi/theBeamBook](https://github.com/happi/theBeamBook)
+
 * https://www.reddit.com/r/erlang/comments/52gebj/technical_documentation_for_the_vm_beam
 
 * BEAM File Format
@@ -14,8 +16,7 @@
 
   * 一部情報が古く、正確ではなくなっている。
 
-* happi/theBeamBook
-  * https://github.com/happi/theBeamBook
+
 
 
 [The Erlang BEAM Virtual Machine Specification](http://www.cs-lab.org/historical_beam_instruction_set.html)
