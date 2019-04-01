@@ -1,5 +1,7 @@
 * [OTPメモ](OTPメモ)
 
+* https://github.com/llaisdy/beam_languages
+
 * [happi/theBeamBook](https://github.com/happi/theBeamBook)
   * [Modules and The BEAM File Format (16p)](https://happi.github.io/theBeamBook/#CH-beam_modules)
 
